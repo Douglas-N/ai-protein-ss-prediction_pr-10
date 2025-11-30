@@ -1,0 +1,10 @@
+torch>=2.1.0
+torchvision
+transformers
+datasets
+numpy
+pandas
+scikit-learn
+biopython
+pyyaml
+boto3
