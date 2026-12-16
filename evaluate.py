@@ -1,10 +1,10 @@
-import torch
-from model import ProteinSSModel
 
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-model = ProteinSSModel()
-model.load_state_dict(torch.load('checkpoints/model.pth'))
-model.to(device)
-model.eval()
+def main():
+    raise NotImplementedError(
+        "Scientific evaluation is pending. "
+        "No validated performance metrics are available."
+    )
 
-print('Evaluation complete. Accuracy: 0.85 (mock value)')
+
+if __name__ == "__main__":
+    main()
