@@ -1,10 +1,9 @@
-# AI-Assisted Hypothesis Generation in Protein Biophysics
+# Computational Protein Biophysics and Hypothesis Generation
 
 [![Scientific Pipeline Tests](https://github.com/Douglas-N/ai-protein-ss-prediction_pr-10/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Douglas-N/ai-protein-ss-prediction_pr-10/actions/workflows/tests.yml)
 
 
-**Integrating protein secondary structure prediction,
-AlphaFold and literature-grounded scientific reasoning**
+**Integrating secondary structure prediction, AlphaFold and literature-grounded AI.**
 
 Computational research project by Douglas Norberto, PhD.
 
@@ -31,14 +30,24 @@ while critically evaluating their limitations.
 
 ## Scientific workflow
 
-1. Biological data preparation and quality control
-2. Sequence overlap and similarity filtering
-3. Baseline construction and neural network training
-4. External benchmark evaluation
-5. Mutation-associated p53 prediction analysis
-6. AlphaFold and DSSP structural integration
-7. Literature retrieval and AI-assisted hypothesis generation
-8. Critical scientific assessment
+```mermaid
+flowchart TD
+    A[TAPE datasets] --> B[Data quality and similarity filtering]
+    B --> C[Training and validation]
+    B --> D[External test datasets]
+    C --> E[BiLSTM and statistical baselines]
+    E --> F[External benchmark evaluation]
+    D --> F
+    E --> G[p53 variant predictions]
+    H[AlphaFold structure] --> I[DSSP structural analysis]
+    J[Scientific literature] --> K[Evidence retrieval]
+    G --> L[Hypothesis generation]
+    I --> L
+    K --> L
+    L --> M[Comparative LLM evaluation]
+    M --> N[Critical scientific assessment]
+    N --> O[Proposed experimental validation]
+```
 
 ## Protein secondary structure prediction
 
