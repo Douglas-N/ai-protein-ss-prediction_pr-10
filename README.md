@@ -1,5 +1,8 @@
 # AI-Assisted Hypothesis Generation in Protein Biophysics
 
+[![Scientific Pipeline Tests](https://github.com/Douglas-N/ai-protein-ss-prediction_pr-10/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Douglas-N/ai-protein-ss-prediction_pr-10/actions/workflows/tests.yml)
+
+
 **Integrating protein secondary structure prediction,
 AlphaFold and literature-grounded scientific reasoning**
 
