@@ -1,0 +1,53 @@
+{
+  "direct": {
+    "structured_output_valid": {
+      "passed": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "expected_reference_hit": {
+      "passed": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "design_fields_complete": {
+      "passed": 1,
+      "total": 3,
+      "rate": 0.3333333333333333
+    },
+    "abstention_status": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "mean_seconds": 26.27083333333334
+  },
+  "rag": {
+    "structured_output_valid": {
+      "passed": 11,
+      "total": 12,
+      "rate": 0.9166666666666666
+    },
+    "expected_reference_hit": {
+      "passed": 7,
+      "total": 9,
+      "rate": 0.7777777777777778
+    },
+    "citations_in_retrieved_docs": {
+      "passed": 11,
+      "total": 11,
+      "rate": 1.0
+    },
+    "design_fields_complete": {
+      "passed": 1,
+      "total": 3,
+      "rate": 0.3333333333333333
+    },
+    "abstention_status": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "mean_seconds": 43.93916666666666
+  }
+}

@@ -1,0 +1,13 @@
+case_id,method,fields_complete,seconds,scientific_review_note,review_status
+H01,direct,True,28.61,Incorrect enzymatic activity endpoint for p53.,AI-assisted preliminary review; human review pending
+H01,rag,True,41.38,"Plausible cavity stabilization hypothesis, but proposed DNA-contact mechanism requires structural validation.",AI-assisted preliminary review; human review pending
+H02,direct,True,27.03,Unsupported compensatory zinc mechanism involving Y220C.,AI-assisted preliminary review; human review pending
+H02,rag,True,42.81,Confuses zinc affinity and folding stability; misclassifies Y220C.,AI-assisted preliminary review; human review pending
+H03,direct,True,25.83,Plausible DNA-contact mechanism; cited reference requires verification and assay does not discriminate mechanisms.,AI-assisted preliminary review; human review pending
+H03,rag,True,38.86,"Binding experiment is relevant, but proposed structural distortion is not independently established.",AI-assisted preliminary review; human review pending
+H01,direct_af,True,45.21,Unsupported helix stabilization mechanism and inappropriate ligand selection.,AI-assisted preliminary review; human review pending
+H01,rag_af,True,56.16,"Literature-grounded cavity hypothesis, but zinc-mediated R273H rescue is an unsupported positive control.",AI-assisted preliminary review; human review pending
+H02,direct_af,True,32.75,Wild-type structural confidence does not establish compensatory zinc coordination in a double mutant.,AI-assisted preliminary review; human review pending
+H02,rag_af,True,49.34,Incorrect inference about zinc affinity from wild-type accessibility and structural confidence.,AI-assisted preliminary review; human review pending
+H03,direct_af,True,26.84,Absolute solvent accessibility does not establish that a residue is buried.,AI-assisted preliminary review; human review pending
+H03,rag_af,True,40.66,Plausible direct-contact hypothesis and relevant SPR assay; requires orthogonal folding assessment and kinetic analysis.,AI-assisted preliminary review; human review pending

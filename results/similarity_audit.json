@@ -1,0 +1,22 @@
+{
+  "mmseqs_version": "20-ae60e",
+  "min_sequence_identity": 0.25,
+  "min_coverage": 0.8,
+  "evalue": 0.001,
+  "splits": {
+    "train": {
+      "alignment_hits": 388,
+      "records_before": 8675,
+      "records_removed": 309,
+      "records_retained": 8366,
+      "residues_retained": 2123352
+    },
+    "valid": {
+      "alignment_hits": 8,
+      "records_before": 2170,
+      "records_removed": 8,
+      "records_retained": 2162,
+      "residues_retained": 554689
+    }
+  }
+}

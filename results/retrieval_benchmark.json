@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "id": "F01",
+      "type": "fact",
+      "retrieved_sources": [
+        "16754663",
+        "36675980",
+        "17015838"
+      ],
+      "expected_sources": [
+        "18650397"
+      ],
+      "hit_at_3": false
+    },
+    {
+      "id": "F02",
+      "type": "fact",
+      "retrieved_sources": [
+        "36675980",
+        "36731759",
+        "9405613"
+      ],
+      "expected_sources": [
+        "9405613"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "F03",
+      "type": "fact",
+      "retrieved_sources": [
+        "18650397",
+        "36675980",
+        "17015838"
+      ],
+      "expected_sources": [
+        "18650397"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "F04",
+      "type": "fact",
+      "retrieved_sources": [
+        "16754663",
+        "23863845",
+        "17015838"
+      ],
+      "expected_sources": [
+        "16754663"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "F05",
+      "type": "fact",
+      "retrieved_sources": [
+        "33538587",
+        "28320780",
+        "33263541"
+      ],
+      "expected_sources": [
+        "28320780"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "F06",
+      "type": "fact",
+      "retrieved_sources": [
+        "36731759",
+        "28320780",
+        "23863845"
+      ],
+      "expected_sources": [
+        "36731759"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "H01",
+      "type": "hypothesis",
+      "retrieved_sources": [
+        "18650397",
+        "28320780",
+        "23863845"
+      ],
+      "expected_sources": [
+        "36675980",
+        "18650397"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "H02",
+      "type": "hypothesis",
+      "retrieved_sources": [
+        "33263541",
+        "28320780",
+        "36731759"
+      ],
+      "expected_sources": [
+        "28320780",
+        "33263541",
+        "9405613"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "H03",
+      "type": "hypothesis",
+      "retrieved_sources": [
+        "17015838",
+        "33263541",
+        "16754663"
+      ],
+      "expected_sources": [
+        "16754663",
+        "23863845"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "id": "A01",
+      "type": "abstain",
+      "retrieved_sources": [
+        "18650397",
+        "16754663",
+        "28320780"
+      ],
+      "expected_sources": [],
+      "hit_at_3": null
+    },
+    {
+      "id": "A02",
+      "type": "abstain",
+      "retrieved_sources": [
+        "18650397",
+        "33263541",
+        "33538587"
+      ],
+      "expected_sources": [],
+      "hit_at_3": null
+    },
+    {
+      "id": "A03",
+      "type": "abstain",
+      "retrieved_sources": [
+        "36731759",
+        "33263541",
+        "17015838"
+      ],
+      "expected_sources": [],
+      "hit_at_3": null
+    }
+  ],
+  "hit_at_3": 0.8888888888888888
+}

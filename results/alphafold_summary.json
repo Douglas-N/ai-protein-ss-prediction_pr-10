@@ -1,0 +1,41 @@
+{
+  "source": "RCSB Mol* export, AF_AFP04637F1",
+  "uniprot": "P04637",
+  "cif_sha256": "33a3d38879c2d5a86421dc707e610d327db0679ba9cf0f801269731687417ade",
+  "total_residues": 393,
+  "global_mean_pLDDT": 75.05012722646309,
+  "domain_residues": 219,
+  "domain_mean_pLDDT": 90.8441095890411,
+  "mutation_sites": [
+    {
+      "position": 175,
+      "amino_acid": "R",
+      "DSSP": "-",
+      "Q3": "C",
+      "pLDDT": 96.62,
+      "accessible_surface_A2": 6,
+      "phi": -68.2,
+      "psi": 158.0
+    },
+    {
+      "position": 220,
+      "amino_acid": "Y",
+      "DSSP": "-",
+      "Q3": "C",
+      "pLDDT": 97.69,
+      "accessible_surface_A2": 26,
+      "phi": -68.2,
+      "psi": 131.4
+    },
+    {
+      "position": 273,
+      "amino_acid": "R",
+      "DSSP": "E",
+      "Q3": "E",
+      "pLDDT": 98.56,
+      "accessible_surface_A2": 82,
+      "phi": -124.6,
+      "psi": 111.4
+    }
+  ]
+}

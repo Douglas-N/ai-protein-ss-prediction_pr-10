@@ -1,0 +1,76 @@
+{
+  "dataset": "TAPE Secondary Structure",
+  "splits": {
+    "casp12": {
+      "records": 21,
+      "unique_sequences": 21,
+      "residues": 7256,
+      "min_length": 76,
+      "max_length": 1494,
+      "mean_length": 345.52,
+      "q3_distribution": {
+        "2": 3537,
+        "1": 1478,
+        "0": 2241
+      }
+    },
+    "cb513": {
+      "records": 513,
+      "unique_sequences": 434,
+      "residues": 144360,
+      "min_length": 20,
+      "max_length": 874,
+      "mean_length": 281.4,
+      "q3_distribution": {
+        "2": 63208,
+        "0": 49182,
+        "1": 31970
+      }
+    },
+    "train": {
+      "records": 8678,
+      "unique_sequences": 8678,
+      "residues": 2221507,
+      "min_length": 20,
+      "max_length": 1632,
+      "mean_length": 255.99,
+      "q3_distribution": {
+        "2": 946965,
+        "0": 799086,
+        "1": 475456
+      }
+    },
+    "ts115": {
+      "records": 115,
+      "unique_sequences": 115,
+      "residues": 29704,
+      "min_length": 43,
+      "max_length": 1111,
+      "mean_length": 258.3,
+      "q3_distribution": {
+        "2": 12683,
+        "0": 11641,
+        "1": 5380
+      }
+    },
+    "valid": {
+      "records": 2170,
+      "unique_sequences": 2170,
+      "residues": 556931,
+      "min_length": 20,
+      "max_length": 1228,
+      "mean_length": 256.65,
+      "q3_distribution": {
+        "2": 234776,
+        "1": 114918,
+        "0": 207237
+      }
+    }
+  },
+  "exact_sequence_overlap_with_train": {
+    "valid": 0,
+    "cb513": 2,
+    "ts115": 1,
+    "casp12": 0
+  }
+}

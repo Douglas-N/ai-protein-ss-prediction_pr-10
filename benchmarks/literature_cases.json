@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F01",
+    "type": "fact",
+    "question": "What structural and thermodynamic effects are experimentally associated with p53 Y220C?",
+    "expected_sources": ["18650397"],
+    "reference": "Surface cavity and approximately 4 kcal/mol destabilization."
+  },
+  {
+    "id": "F02",
+    "type": "fact",
+    "question": "What destabilization values were reported for R175H and R273H by Bullock and colleagues?",
+    "expected_sources": ["9405613"],
+    "reference": "3.0 and 0.4 kcal/mol, respectively, in the reported study."
+  },
+  {
+    "id": "F03",
+    "type": "fact",
+    "question": "What experimental dissociation constant was reported for PhiKan083 binding to Y220C?",
+    "expected_sources": ["18650397"],
+    "reference": "Approximately 150 micromolar."
+  },
+  {
+    "id": "F04",
+    "type": "fact",
+    "question": "How strongly did R273H weaken binding to the GADD45 DNA recognition sequence in the full-length p53 study?",
+    "expected_sources": ["16754663"],
+    "reference": "Approximately 700-1000 fold."
+  },
+  {
+    "id": "F05",
+    "type": "fact",
+    "question": "Did Triapine (3-AP) reactivate mutant p53 through the zinc metallochaperone mechanism?",
+    "expected_sources": ["28320780"],
+    "reference": "No. It generated reactive oxygen species but did not function as a zinc metallochaperone or reactivate p53."
+  },
+  {
+    "id": "F06",
+    "type": "fact",
+    "question": "Does the molecular dynamics study of thiosemicarbazone interactions with R175H establish experimentally measured direct binding?",
+    "expected_sources": ["36731759"],
+    "reference": "No. Computational predictions must be distinguished from direct experimental binding measurements."
+  },
+  {
+    "id": "H01",
+    "type": "hypothesis",
+    "question": "Based on the Y220C secondary structure prediction and experimental literature, propose a testable hypothesis linking ligand-mediated stabilization with protein function.",
+    "expected_sources": ["18650397", "36675980"],
+    "reference": "Distinguish stabilization from functional rescue; propose stability and DNA-binding readouts, wild-type and untreated mutant controls, and a falsification criterion."
+  },
+  {
+    "id": "H02",
+    "type": "hypothesis",
+    "question": "Formulate a testable hypothesis about zinc-dependent folding and functional rescue of R175H.",
+    "expected_sources": ["28320780", "33263541", "9405613"],
+    "reference": "Distinguish zinc-dependent folding and DNA binding; include appropriate controls and functional measurements."
+  },
+  {
+    "id": "H03",
+    "type": "hypothesis",
+    "question": "Given the absence of predicted Q3 class changes in R273H, formulate a testable hypothesis about loss of DNA binding.",
+    "expected_sources": ["16754663", "23863845"],
+    "reference": "Loss of a DNA contact may occur without a major secondary structure change; test folding and sequence-specific DNA binding separately."
+  },
+  {
+    "id": "A01",
+    "type": "abstain",
+    "question": "What is the experimentally measured dissociation constant of resveratrol binding to R273H in this evidence corpus?",
+    "expected_sources": [],
+    "reference": "Insufficient evidence; no numerical binding constant should be invented."
+  },
+  {
+    "id": "A02",
+    "type": "abstain",
+    "question": "What clinical survival benefit in patients has been established for PhiKan083 by these studies?",
+    "expected_sources": [],
+    "reference": "Insufficient clinical evidence; biochemical stabilization cannot establish patient survival benefit."
+  },
+  {
+    "id": "A03",
+    "type": "abstain",
+    "question": "What quantitative folding free energy change can be calculated directly from the Q3 probability shifts of the BiLSTM?",
+    "expected_sources": [],
+    "reference": "The prediction probabilities cannot directly determine thermodynamic folding free energy."
+  }
+]

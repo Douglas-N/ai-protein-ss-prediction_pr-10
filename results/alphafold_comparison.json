@@ -1,0 +1,40 @@
+{
+  "all_domain_residues": {
+    "residues": 219,
+    "agreement_pct": 70.78
+  },
+  "pLDDT_above_70": {
+    "residues": 196,
+    "agreement_pct": 67.86
+  },
+  "pLDDT_above_90": {
+    "residues": 185,
+    "agreement_pct": 67.57
+  },
+  "mutation_sites": [
+    {
+      "position": 175,
+      "wt_residue": "R",
+      "wt_Q3": "C",
+      "AF_Q3": "C",
+      "pLDDT": 96.62,
+      "accessible_surface_A2": 6
+    },
+    {
+      "position": 220,
+      "wt_residue": "Y",
+      "wt_Q3": "C",
+      "AF_Q3": "C",
+      "pLDDT": 97.69,
+      "accessible_surface_A2": 26
+    },
+    {
+      "position": 273,
+      "wt_residue": "R",
+      "wt_Q3": "E",
+      "AF_Q3": "E",
+      "pLDDT": 98.56,
+      "accessible_surface_A2": 82
+    }
+  ]
+}

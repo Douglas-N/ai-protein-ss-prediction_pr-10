@@ -1,0 +1,32 @@
+[
+  {
+    "variant": "Y220C",
+    "construct": "94-312",
+    "residues": 219,
+    "Q3_class_changes": 1,
+    "local_Q3_changes": 1,
+    "local_mean_probability_shift": 0.009907745756208897,
+    "max_probability_shift": 0.05470671132206917,
+    "max_shift_position": 220
+  },
+  {
+    "variant": "R175H",
+    "construct": "94-312",
+    "residues": 219,
+    "Q3_class_changes": 1,
+    "local_Q3_changes": 0,
+    "local_mean_probability_shift": 0.009670701809227467,
+    "max_probability_shift": 0.036113426089286804,
+    "max_shift_position": 175
+  },
+  {
+    "variant": "R273H",
+    "construct": "94-312",
+    "residues": 219,
+    "Q3_class_changes": 0,
+    "local_Q3_changes": 0,
+    "local_mean_probability_shift": 0.013704914599657059,
+    "max_probability_shift": 0.04139874875545502,
+    "max_shift_position": 270
+  }
+]

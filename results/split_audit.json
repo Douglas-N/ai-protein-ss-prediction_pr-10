@@ -1,0 +1,58 @@
+{
+  "exact_overlaps": {
+    "train_vs_valid": 0,
+    "train_vs_cb513": 2,
+    "train_vs_ts115": 1,
+    "train_vs_casp12": 0,
+    "valid_vs_cb513": 0,
+    "valid_vs_ts115": 0,
+    "valid_vs_casp12": 0,
+    "cb513_vs_ts115": 0,
+    "cb513_vs_casp12": 0,
+    "ts115_vs_casp12": 4
+  },
+  "residue_coverage": {
+    "train": {
+      "total_residues": 2221507,
+      "resolved_residues": 2076834,
+      "eligible_residues": 2076834,
+      "records_without_eligible_residues": 0
+    },
+    "valid": {
+      "total_residues": 556931,
+      "resolved_residues": 522013,
+      "eligible_residues": 522013,
+      "records_without_eligible_residues": 0
+    },
+    "cb513": {
+      "total_residues": 144360,
+      "resolved_residues": 140831,
+      "eligible_residues": 83772,
+      "records_without_eligible_residues": 2
+    },
+    "ts115": {
+      "total_residues": 29704,
+      "resolved_residues": 27501,
+      "eligible_residues": 27501,
+      "records_without_eligible_residues": 0
+    },
+    "casp12": {
+      "total_residues": 7256,
+      "resolved_residues": 6420,
+      "eligible_residues": 6420,
+      "records_without_eligible_residues": 0
+    }
+  },
+  "filtering": {
+    "train": {
+      "original": 8678,
+      "retained": 8675,
+      "removed": 3
+    },
+    "valid": {
+      "original": 2170,
+      "retained": 2170,
+      "removed": 0
+    }
+  }
+}

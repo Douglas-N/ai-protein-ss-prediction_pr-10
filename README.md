@@ -1,51 +1,190 @@
+# AI-Assisted Hypothesis Generation in Protein Biophysics
 
-# Protein Secondary Structure Prediction — ML Prototype
+**Integrating protein secondary structure prediction,
+AlphaFold and literature-grounded scientific reasoning**
+
+Research portfolio project by Douglas Norberto, PhD.
 
 ## Overview
 
-An exploratory machine learning prototype investigating the prediction of protein secondary structure from amino acid sequences.
+An exploratory computational research workflow connecting
+protein structure prediction with molecular oncology,
+literature retrieval and experimentally testable
+hypothesis generation.
 
-The project explores the integration of biological sequence data, neural network architectures and reproducible computational workflows.
+The objective is to investigate how machine learning
+and large language models can support scientific reasoning
+while critically evaluating their limitations.
 
-## Current Project Status
+## Key results
 
-Early-stage research and development prototype.
+- 8,366 training protein records after similarity filtering.
+- 59,811-parameter bidirectional LSTM model.
+- 117,693 eligible residues evaluated in external benchmarks.
+- 6.46–9.74 percentage-point improvement over the strongest baseline.
+- 70.78% agreement with an AlphaFold-derived p53 reference.
+- 36 local LLM inference runs across the study.
+- 11 automated pipeline tests passed.
 
-### Components
+## Scientific workflow
 
-- PyTorch model architecture using embeddings and a bidirectional LSTM.
-- Preliminary dataset-loading module.
-- Demonstrative training script.
-- Evaluation script scaffold.
-- YAML-based configuration.
-- Preliminary Docker configuration.
-- React frontend concept.
-- Proposed Flask API integration.
+1. Biological data preparation and quality control
+2. Sequence overlap and similarity filtering
+3. Baseline construction and neural network training
+4. External benchmark evaluation
+5. Mutation-associated p53 prediction analysis
+6. AlphaFold and DSSP structural integration
+7. Literature retrieval and AI-assisted hypothesis generation
+8. Critical scientific assessment
 
-### Limitations
+## Protein secondary structure prediction
 
-- The current training script uses randomly generated inputs and labels for demonstration purposes.
-- Biological sequence encoding and residue-level annotation are not yet implemented.
-- The current model produces sequence-level classification outputs rather than residue-level secondary structure predictions.
-- Dataset compatibility requires verification.
-- Scientific validation and performance benchmarking have not been completed.
-- The container configuration and proposed deployment architecture have not been fully tested.
+A bidirectional long short-term memory model (BiLSTM)
+implemented in PyTorch predicts secondary structure per residue.
 
-No validated prediction accuracy is currently reported.
+Three classes (Q3): helix, beta strand and coil.
 
-## Technologies
+TAPE secondary structure datasets provide the experimental
+annotations. Exact sequence overlap checks and MMseqs2
+filtering precede training.
 
-Python, PyTorch, Hugging Face Datasets, YAML, Docker, React and Git.
+| Benchmark | Local-context baseline | BiLSTM | Improvement |
+|---|---:|---:|---:|
+| CB513 | 61.31% | 67.77% | +6.46 pp |
+| TS115 | 63.10% | 70.55% | +7.45 pp |
+| CASP12 | 59.10% | 68.83% | +9.74 pp |
 
-## Next Development Steps
+Best validation Q3 accuracy: 68.84%.
 
-1. Validate the dataset and secondary structure annotations.
-2. Implement amino acid tokenisation and sequence padding.
-3. Develop residue-level classification.
-4. Establish independent training, validation and test datasets.
-5. Calculate reproducible performance metrics.
-6. Test containerisation and API integration.
+![Benchmark comparison](figures/benchmark_comparison.png)
+
+Additional figures:
+
+- [Learning curves](figures/learning_curves.png)
+- [Confusion matrices](figures/confusion_matrices.png)
+
+## Molecular oncology case study: p53
+
+Three cancer-associated substitutions were investigated
+within residues 94–312.
+
+| Variant | Biological context | Q3 class changes |
+|---|---|---:|
+| Y220C | Local packing and stability | 1 |
+| R175H | Zinc-dependent folding | 1 |
+| R273H | DNA recognition and binding | 0 |
+
+The model identified small changes in secondary structure
+probabilities. These predictions do not establish altered
+thermodynamic stability, binding affinity or causal mechanisms.
+
+## AlphaFold structural integration
+
+The wild-type p53 AlphaFold structure was processed using
+DSSP to derive secondary structure, solvent-accessible
+surface area and backbone dihedral angles.
+
+| Comparison | Residues | Q3 agreement |
+|---|---:|---:|
+| Complete study segment | 219 | 70.78% |
+| pLDDT above 70 | 196 | 67.86% |
+| pLDDT above 90 | 185 | 67.57% |
+
+Both methods agreed on all three wild-type mutation sites.
+
+![Integrated p53 analysis](figures/p53_alphafold_comparison.png)
+
+This is agreement between computational approaches,
+not accuracy against an experimental structure.
+
+## Scientific AI evaluation
+
+A local Ministral 3 8B language model was evaluated
+using direct inference and retrieval-augmented generation
+(RAG), with TF-IDF literature retrieval.
+
+| Metric | Direct | RAG |
+|---|---:|---:|
+| Expected reference identifier hit | 0/9 | 7/9 |
+| Valid structured outputs | 12/12 | 11/12 |
+
+Retrieval Hit@3: 8/9 cases with expected references.
+
+Reference identification is not equivalent to factual accuracy.
+
+## Experimental hypothesis generation
+
+Three biological questions were evaluated across
+four conditions:
+
+- Direct inference
+- Literature retrieval
+- AlphaFold-derived structural context
+- Combined literature and structural context
+
+The structured outputs address hypotheses, evidence,
+experimental design, controls, expected observations,
+falsification criteria, alternative explanations and limitations.
+
+All 12 final outputs contained the required fields.
+
+Preliminary AI-assisted review identified persistent
+biological errors and unsupported mechanistic interpretations,
+even when literature and structural evidence were supplied.
+
+[Preliminary scientific review](results/hypothesis_review_draft.csv)
+
+Independent human assessment remains pending.
+
+## Reproducibility
+
+Executed locally using Python 3.14 and PyTorch on Apple
+Silicon (Metal Performance Shaders acceleration).
+
+Python dependencies: requirements.txt.
+Tested environment: requirements-lock.txt.
+
+External tools: MMseqs2, DSSP 4.6.1 and Ollama.
+
+See [reproducibility instructions](docs/REPRODUCIBILITY.md).
+
+Training data and generated checkpoints are not committed.
+Benchmark results, structural reference and analysis
+scripts are retained.
+
+Run automated tests:
+
+    python -m pytest -q
+
+## Limitations
+
+- Lightweight research model, not a state-of-the-art predictor.
+- Similarity filtering cannot exclude all remote homology.
+- AlphaFold provides computational structural context,
+  not experimental validation or mutant stability estimates.
+- Small exploratory LLM benchmark with reused development cases.
+- Structural-context prompts also include interpretation instructions.
+- Proposed experiments have not been performed.
+- Scientific assessments are preliminary and AI-assisted.
+- Historical frontend and deployment scaffolds are not validated.
+
+## Outlook
+
+Extend the reproducible local workflow to AWS-based
+scientific computing, enabling scalable data processing,
+model training and comparative LLM evaluation.
+
+## Data sources and references
+
+- [TAPE benchmarks](https://github.com/songlab-cal/tape)
+- [UniProt P04637](https://www.uniprot.org/uniprotkb/P04637)
+- [AlphaFold p53 structure](https://www.rcsb.org/structure/AF_AFP04637F1)
+- [DSSP](https://github.com/PDB-REDO/dssp)
+- [Y220C stabilization](https://pubmed.ncbi.nlm.nih.gov/18650397/)
+- [Zinc-dependent folding](https://pubmed.ncbi.nlm.nih.gov/33263541/)
+- [DNA-contact mutations](https://pubmed.ncbi.nlm.nih.gov/23863845/)
 
 ## License
 
-MIT
+Project code: MIT.
+Third-party data retain their original licenses.
