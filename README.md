@@ -1,9 +1,9 @@
-# Computational Protein Biophysics and Hypothesis Generation
+# Protein Secondary Structure Prediction and Hypothesis Generation
 
 [![Scientific Pipeline Tests](https://github.com/Douglas-N/ai-protein-ss-prediction_pr-10/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Douglas-N/ai-protein-ss-prediction_pr-10/actions/workflows/tests.yml)
 
 
-**Integrating secondary structure prediction, AlphaFold and literature-grounded AI.**
+**Integrating machine learning, AlphaFold and literature-grounded scientific reasoning.**
 
 Computational research project by Douglas Norberto, PhD.
 
@@ -108,6 +108,8 @@ Both methods agreed on all three wild-type mutation sites.
 
 This is agreement between computational approaches,
 not accuracy against an experimental structure.
+
+No mutant tertiary structures were predicted, and the impact of secondary structure changes on three-dimensional folding was not evaluated.
 
 ## Scientific AI evaluation
 
