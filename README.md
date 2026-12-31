@@ -3,7 +3,7 @@
 **Integrating protein secondary structure prediction,
 AlphaFold and literature-grounded scientific reasoning**
 
-Research portfolio project by Douglas Norberto, PhD.
+Computational research project by Douglas Norberto, PhD.
 
 ## Overview
 
@@ -183,6 +183,31 @@ model training and comparative LLM evaluation.
 - [Y220C stabilization](https://pubmed.ncbi.nlm.nih.gov/18650397/)
 - [Zinc-dependent folding](https://pubmed.ncbi.nlm.nih.gov/33263541/)
 - [DNA-contact mutations](https://pubmed.ncbi.nlm.nih.gov/23863845/)
+
+## Technical and methodological references
+
+### Scientific computing and machine learning
+
+- [Python 3.14 documentation](https://docs.python.org/3.14/)
+- [PyTorch documentation](https://docs.pytorch.org/)
+- [Long short-term memory networks (LSTM)](https://docs.pytorch.org/docs/main/generated/torch.nn.LSTM.html)
+- [Biopython documentation](https://biopython.org/wiki/Documentation)
+- [MMseqs2 sequence search and clustering](https://github.com/soedinglab/MMseqs2)
+
+### Structural biology and bioinformatics
+
+- [AlphaFold Database: confidence and interpretation](https://www.alphafold.ebi.ac.uk/faq)
+- [AlphaFold and the human proteome, Nature (2021)](https://www.nature.com/articles/s41586-021-03828-1)
+- [DSSP structural assignments](https://github.com/PDB-REDO/dssp)
+- [TAPE protein benchmarks](https://github.com/songlab-cal/tape)
+
+### Language models and evidence retrieval
+
+- [Hugging Face LLM course](https://huggingface.co/docs/course/chapter1/1)
+- [Ministral 3 8B model](https://ollama.com/library/ministral-3:8b)
+- [Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [TF-IDF text representation](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
+- [Retrieval-Augmented Generation, Lewis et al. (2020)](https://arxiv.org/abs/2005.11401)
 
 ## License
 
